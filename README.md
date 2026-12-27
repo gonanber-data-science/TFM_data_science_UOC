@@ -27,9 +27,9 @@ Se utiliza el dataset de [H&M Personalized Fashion Recommendations](https://www.
 
 Se recomienda **Python 3.13**. El histórico contiene más de 31 millones de líneas. La creación del maestro, el entrenamiento y las exportaciones completas requieren memoria y espacio en disco suficientes. Se ha ejecutado en un ordenador con un procesador M4 Pro, 512 GB de memoria SSD y 24 GB de memoria RAM
 
-1. Instala las [dependencias](requirements.txt) y abre JupyterLab desde `00_TFM_Code`. Los cuadernos resuelven sus rutas desde esta carpeta.
+1. Abre JupyterLab desde `00_TFM_Code` e instala las librerías necesarias. Los cuadernos resuelven sus rutas desde esta carpeta.
 
-2. Inicia sesión en Kaggle, y ejecuta `00_get_data.ipynb`.
+2. Inicia sesión en Kaggle, ten la clave API disponible y ejecuta `00_get_data.ipynb`.
 
 3. Ejecuta `01_Analisis_Exploratorio.ipynb` para crear el maestro. A continuación ejecuta los cuadernos `02` y `03`. Ambos leen el maestro y pueden ejecutarse de forma independiente.
 
@@ -48,3 +48,5 @@ Los cuatro archivos se crean en `00_TFM_Code/00_Data/Processed/`.
 ## Power BI
 
 El diseño del informe contempla dos vistas, **Clientes** y **Recomendaciones por cliente**. La primera permite explorar perfiles y compras por segmento. La segunda permite seleccionar un cliente, consultar los artículos recomendados por modelo y distinguir los que ya figuran en su histórico.
+
+El archivo pbix tiene un peso aproximado de 1 GB y supera el máximo de GitHub. Quedo a disposición de compartir el archivo de cualquier otro modo.
